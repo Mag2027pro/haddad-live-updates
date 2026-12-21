@@ -1,7 +1,7 @@
 {
   "latestVersionCode": 260,
-  "minVersionCode": 1,
-  "versionName": "2.6.0",
-  "apkUrl": "https://github.com/Mag2027pro/haddad-live-updates/releases/download/v2.6.0/HaddadLive.apk",
+  "minVersionCode": 259,
+  "versionName": "2.6.1",
+  "apkUrl": "https://github.com/Mag2027pro/haddad-live-updates/releases/download/v2.6.1/HaddadLive.apk",
   "notes": "• Nouveau tableau Scoreboard.\n• Offres Base / Silver / Gold.\n• Corrections diverses."
 }
