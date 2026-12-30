@@ -4,4 +4,6 @@
   "versionName": "2.6.3",
   "apkUrl": "https://github.com/Mag2027pro/haddad-live-updates/releases/download/v2.6.3/HaddadLive.apk",
   "notes": "• Améliorations de l'application."
+  "notes": "• Passer la main entre deux téléphones.",
+  "blocked": ["1A2B-3C4D-5E6F-XXXX"]
 }
